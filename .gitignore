@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+BOT_Telegram.env
+
+output/
+logs/*.log
+processed_articles.json
+
+.claude/
