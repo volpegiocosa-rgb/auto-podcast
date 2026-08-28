@@ -69,6 +69,7 @@ def generate_audio(title: str, article_url: str) -> dict[str, Path]:
             "generate", "audio",
             "--prompt-file", str(PROMPT_FILE),
             "--format", fmt,
+            "--language", "it",
             "--wait",
         )
         dest = OUTPUT_DIR / f"{slug}_{kind}.m4a"

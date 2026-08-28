@@ -6,7 +6,7 @@ Genera automaticamente un podcast (audio overview) a partire dall'ultimo articol
 
 1. Controlla il feed RSS di Volpe Giocosa (`https://www.volpegiocosa.it/feed/`) alla ricerca di un nuovo articolo non ancora processato.
 2. Se trovato, crea un nuovo notebook su NotebookLM con il titolo dell'articolo e vi aggiunge il link come fonte.
-3. Genera due audio overview basati sul prompt in [`prompt_podcast.md`](prompt_podcast.md):
+3. Genera due audio overview in italiano basati sul prompt in [`prompt_podcast.md`](prompt_podcast.md):
    - **Riepilogo** (formato *brief*)
    - **Approfondimento** (formato *deep-dive*)
 4. Scarica entrambi gli audio nella cartella `output/`.
