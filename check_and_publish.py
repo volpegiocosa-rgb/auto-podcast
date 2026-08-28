@@ -36,10 +36,12 @@ def save_state(processed: set[str]) -> None:
 
 def get_new_entry(processed: set[str]):
     feed = feedparser.parse(FEED_URL)
-    for entry in feed.entries:
-        guid = entry.get("id") or entry.link
-        if guid not in processed:
-            return entry, guid
+    if not feed.entries:
+        return None, None
+    entry = feed.entries[0]
+    guid = entry.get("id") or entry.link
+    if guid not in processed:
+        return entry, guid
     return None, None
 
 
